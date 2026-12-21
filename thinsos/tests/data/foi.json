@@ -1,0 +1,37 @@
+{
+ "featureOfInterest": [
+  {
+   "identifier": "EM131",
+   "name": "Kakanui at Clifton Falls Bridge (EM131)",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -45.0317916896325,
+     170.752200506484
+    ]
+   }
+  },
+  {
+   "identifier": "EM140",
+   "name": "Taieri at Outram (EM140)",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -45.8498115238134,
+     170.242773299825
+    ]
+   }
+  },
+  {
+   "identifier": "GT187",
+   "name": "Minzion Burn at Avenel Station (GT187)",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -45.65863,
+     169.50882
+    ]
+   }
+  }
+ ]
+}

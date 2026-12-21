@@ -4,8 +4,15 @@ Created on Mon Apr 22 09:50:00 2019
 
 @author: michaelek
 """
+import os
+
+import pytest
 from thinsos import SOS
 import pandas as pd
+
+# these contact public servers at import (0.2.0: opt-in; the offline tests are test_sosish.py)
+if not os.environ.get('THINSOS_LIVE'):
+    pytest.skip('live-server tests: set THINSOS_LIVE=1 to run them', allow_module_level=True)
 
 pd.options.display.max_columns = 10
 

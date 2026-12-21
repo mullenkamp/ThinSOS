@@ -10,7 +10,7 @@ here = os.path.abspath(os.path.dirname(__file__))
 name = 'ThinSOS'
 main_package = 'thinsos'
 # datasets = 'datasets'
-version = '0.0.12'
+version = '0.2.0'  # pyproject.toml (hatch) builds the package; kept in step with it
 
 # The below code is for readthedocs. To have sphinx/readthedocs interact with
 # the contained package, readthedocs needs to build the package. But the dependencies
@@ -18,7 +18,7 @@ version = '0.0.12'
 if os.environ.get('READTHEDOCS', False) == 'True':
     INSTALL_REQUIRES = []
 else:
-    INSTALL_REQUIRES = ['pandas', 'requests']
+    INSTALL_REQUIRES = ['pandas>=2', 'urllib3>=2']
 
 # Get the long description from the README file
 with open(os.path.join(here, 'README.rst'), encoding='utf-8') as f:

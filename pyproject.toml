@@ -11,8 +11,8 @@ classifiers = [
 ]
 requires-python = ">=3.9"
 dependencies = [
-  'pandas',
-  'requests'
+  'pandas>=2',
+  'urllib3>=2'
 ]
 
 # [tool.ruff]
