@@ -1,0 +1,26 @@
+{
+ "observations": [
+  {
+   "type": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
+   "procedure": "Environmental_Monitoring",
+   "observableProperty": "Discharge",
+   "featureOfInterest": {
+    "identifier": "EM131",
+    "name": "Kakanui at Clifton Falls Bridge (EM131)",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -45.0317916896325,
+      170.752200506484
+     ]
+    }
+   },
+   "phenomenonTime": "2026-12-20T00:00:00.000Z",
+   "resultTime": "2026-12-20T21:18:19.511Z",
+   "result": {
+    "uom": "m^3/s",
+    "value": 0.644
+   }
+  }
+ ]
+}

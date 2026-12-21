@@ -1,2 +1,2 @@
-pandas
-requests
+pandas>=2
+urllib3>=2

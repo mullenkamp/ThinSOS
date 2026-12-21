@@ -1,7 +1,7 @@
 [project]
 name = "thinsos"
 authors = [
-  { name = "thinsos", email = "mullenkamp1@gmail.com" }
+  { name = "mullenkamp", email = "mullenkamp1@gmail.com" }
 ]
 description = 'Python API to the 52North SOS implementation'
 readme = "README.rst"
@@ -9,10 +9,10 @@ dynamic = ["version"]
 classifiers = [
     "Programming Language :: Python :: 3 :: Only",
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
-  'pandas',
-  'requests'
+  'pandas>=2',
+  'urllib3>=2'
 ]
 
 # [tool.ruff]
@@ -47,7 +47,7 @@ dependencies = [
     "pytest-cov",
     "mkdocs-material",
     "mkdocstrings[python]",
-    
+
 ]
 
 [[tool.hatch.envs.all.matrix]]

@@ -1,0 +1,71 @@
+{
+ "observations": [
+  {
+   "type": "http://www.opengis.net/def/observationType/OGC-OM/2.0/OM_Measurement",
+   "procedure": "Environmental_Monitoring",
+   "observableProperty": "Discharge",
+   "featureOfInterest": {
+    "identifier": "EM140",
+    "name": "Taieri at Outram (EM140)",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      -45.8498115238134,
+      170.242773299825
+     ]
+    }
+   },
+   "phenomenonTime": [
+    "2026-12-17T23:50:00.000Z",
+    "2026-12-18T00:50:00.000Z"
+   ],
+   "resultTime": "2026-12-20T20:18:54.549Z",
+   "result": {
+    "fields": [
+     {
+      "name": "phenomenonTime",
+      "definition": "http://www.opengis.net/def/property/OGC/0/PhenomenonTime",
+      "type": "time",
+      "uom": "http://www.opengis.net/def/uom/ISO-8601/0/Gregorian"
+     },
+     {
+      "name": "Discharge",
+      "definition": "Discharge",
+      "type": "quantity",
+      "uom": "m^3/s"
+     }
+    ],
+    "values": [
+     [
+      "2026-12-17T23:50:00.000Z",
+      8.82
+     ],
+     [
+      "2026-12-17T23:55:00.000Z",
+      8.79
+     ],
+     [
+      "2026-12-18T00:00:00.000Z",
+      8.86
+     ],
+     [
+      "2026-12-18T00:20:00.000Z",
+      "EMPTY"
+     ],
+     [
+      "2026-12-18T00:40:00.000Z",
+      8.67
+     ],
+     [
+      "2026-12-18T00:45:00.000Z",
+      8.67
+     ],
+     [
+      "2026-12-18T00:50:00.000Z",
+      8.65
+     ]
+    ]
+   }
+  }
+ ]
+}
